@@ -1,0 +1,73 @@
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    max-width: 520px;
+    margin:40px auto;
+    padding: 0 16px;
+    background: rgb(245, 211, 221);
+    color: rgb(74, 21, 43);
+}
+h1{
+    color: rgb(190, 24, 93);
+    margin-bottom: 14px;
+}
+#noteform{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+#noteform label {
+    width: 100%;
+    font-size: 0.95rem;
+    color: rgb(157, 23, 77);
+}
+#noteinput{
+    flex: 1;
+    padding: 9px 12px;
+    border: 1.5px solid rgb(249, 168, 212);
+    border-radius: 10px;
+    background: white;
+}
+#noteform .submitbtn{
+    padding: 9px 13px;
+    border: none;
+    border-radius: 10px;
+    background: rgb(236, 72, 153);
+    color: white;
+    cursor: pointer;
+}
+#noteform .submitbtn:hover{
+    background: rgb(225, 32, 119);
+}
+#mainnote{
+    list-style:lower-greek;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+#mainnote li{
+    display: flex;
+    align-items: center;
+    gap: 8ppx;
+    padding: 8px 10px;
+    background: white;
+    border: 1px solid rgb(251, 207, 232);
+    border-radius: 12px;
+}
+#mainnote li input {
+    flex: 1;
+    border: 1px solid transparent;
+    background: transparent;
+    color: rgb(74, 21, 43);
+    padding: 4px 6px;
+    border-radius: 6px;
+}
+#mainnote li button:last-child {
+    background: rgb(252, 231, 243);
+    color: rgb(190, 24, 93);
+    border: 1px solid pink;
+}
+#mainnote li button:last-child:hover {
+    background: rgb(250, 183, 221);
+}
